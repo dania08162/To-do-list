@@ -7,3 +7,8 @@ def menu():
     print("3. Complete Task")
 
 menu()
+
+def add_task():
+    task = input("Enter a new task: ")
+    tasks.append(task)
+    print(f'Task "{task}" added.')
